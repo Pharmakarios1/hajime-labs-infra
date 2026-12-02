@@ -64,7 +64,9 @@
         "elasticloadbalancing:DeleteListener",
         "elasticloadbalancing:ModifyListener",
         "elasticloadbalancing:AddTags",
-        "elasticloadbalancing:RemoveTags"
+        "elasticloadbalancing:RemoveTags",
+        "elasticloadbalancing:ModifyLoadBalancerAttributes",
+        "elasticloadbalancing:ModifyTargetGroupAttributes"
       ],
       "Resource": "*",
       "Condition": {
@@ -87,7 +89,8 @@
         "iam:DetachRolePolicy",
         "iam:ListAttachedRolePolicies",
         "iam:GetPolicy",
-        "iam:ListPolicyVersions"
+        "iam:ListPolicyVersions",
+        "iam:ListRolePolicies"
       ],
       "Resource": "arn:aws:iam::402385786045:role/ec2-ssm-role"
     },

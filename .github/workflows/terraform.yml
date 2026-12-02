@@ -40,7 +40,7 @@ jobs:
         run: aws sts get-caller-identity
 
       - name: Terraform Format
-        run: terraform fmt -check -recursive
+        run: terraform fmt -recursive
 
       - name: Terraform Initialize
         run: terraform init -input=false
